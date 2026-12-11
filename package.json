@@ -14,7 +14,7 @@
     "bson": "github:PonomareVlad/js-bson#no-tla"
   },
   "devDependencies": {
-    "mongodb": "^6.11.0",
+    "mongodb": "^7.9.0",
     "prettier": "^3.4.1"
   }
 }
